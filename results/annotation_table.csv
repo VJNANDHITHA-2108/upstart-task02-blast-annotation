@@ -1,0 +1,6 @@
+query_id,subject_accession,organism_and_function,identity_cov_evalue,interpretation
+Query_8027105,XEF57200.1,"Homo sapiens (Hb Monza protein)",86.47% / 100% / 2e-97 (score 288),"Human cluster representative (170 aa vs 147 aa query); confirms beta-globin family."
+Query_8027105,AAA35597.1,"Homo sapiens (beta-globin)",93.20% / 100% / 2e-93 (score 277),"Exact-length (147 aa) human match; strongest functional confirmation."
+Query_8027105,NP_001257812.1,"Canis lupus familiaris (hemoglobin subunit beta-like)",89.80% / 100% / 1e-92 (score 275),"Mammalian ortholog cluster (9 members); conserved oxygen transport."
+Query_8027105,NP_001291814.1,"Ailuropoda melanoleuca (hemoglobin subunit delta)",89.80% / 100% / 7e-92 (score 273),"Paralogous cluster (182 members); beta/delta family overlap."
+Query_8027105,EFB18430.1,"Ailuropoda melanoleuca (hypothetical protein PANDA_015769)",90.48% / 100% / 3e-91 (score 275),"Caveat: uncurated hypothetical/longer sequence (258 aa); avoid as primary label."
