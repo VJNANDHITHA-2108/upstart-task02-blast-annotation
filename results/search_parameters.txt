@@ -1,0 +1,6 @@
+RID: JA8S68DP014
+Program: BLASTP
+Query: sp|P68871|HBB_HUMAN (lcl|Query_8027105, 147 aa)
+Database: ClusteredNR (clustered_nr)
+View: Clusters (100 selected)
+Date: 2026-12-18
